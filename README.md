@@ -1,0 +1,1 @@
+Deploy of multi-tier application in multi node cluster . Application consists of backend,frontend and statefulset for storage of data . it is protected by secrets and has network policy associated with frontend and backend pods deployment.
